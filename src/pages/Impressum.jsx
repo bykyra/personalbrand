@@ -50,8 +50,8 @@ function Impressum() {
               <p className="text-xs uppercase tracking-widest text-gray-400 mb-2">Kontakt</p>
               <p className="text-sm text-gray-700">
                 E-Mail:{' '}
-                <a href="mailto:hermann.kyra@gmail.com" className="border-b border-gray-400 hover:text-gray-500 transition-colors">
-                  hermann.kyra@gmail.com
+                <a href="mailto:hello@kyrahermann.com" className="border-b border-gray-400 hover:text-gray-500 transition-colors">
+                  hello@kyrahermann.com
                 </a>
               </p>
             </div>

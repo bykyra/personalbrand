@@ -102,6 +102,7 @@ function Datenschutz() {
           <div className="text-xs text-gray-500">© 2026 Kyra Hermann</div>
           <div className="flex gap-8 text-xs">
             <a href="https://linkedin.com/in/kyrahermann" className="text-gray-600 hover:text-gray-900 transition-colors">LinkedIn</a>
+            <a href="mailto:hello@kyrahermann.com" className="text-gray-600 hover:text-gray-900 transition-colors">Email</a>
           </div>
         </div>
       </footer>
